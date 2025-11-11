@@ -7,7 +7,7 @@
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+    <div className="min-h-screen  via-purple-50 to-pink-50">
       {/* ============================================
           미션 1: 헤더 배경색 바꾸기
           ============================================
@@ -16,7 +16,7 @@ export default function App() {
           예: bg-gradient-to-r from-red-500 to-pink-500
           또는: bg-green-500 (단색)
       */}
-      <header className="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-6 px-6 shadow-lg">
+      <header className="bg-gradient-to-r from-green-600 to-blue-600 text-black py-6 px-6 shadow-lg">
         <div className="container mx-auto">
           <h1 className="text-4xl font-bold mb-2">나의 웹사이트</h1>
           <p className="text-blue-100">Tailwind CSS로 만든 멋진 페이지</p>
@@ -33,10 +33,10 @@ export default function App() {
             - 모서리: rounded → rounded-full, rounded-lg 등
         */}
         <div className="mb-8 flex gap-4 flex-wrap">
-          <button className="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg shadow-md hover:shadow-lg transition-all">
+          <button className="bg-red-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-2xl shadow-md hover:shadow-lg transition-all">
             기본 버튼
           </button>
-          <button className="bg-green-500 hover:bg-green-600 text-white font-semibold py-2 px-4 rounded-full shadow-md hover:shadow-lg transition-all">
+          <button className="bg-green-500 hover:bg-green-600 text-white font-semibold py-2 px-4 rounded-md shadow-md hover:shadow-2xl transition-all">
             둥근 버튼
           </button>
           <button className="bg-gradient-to-r from-pink-500 to-red-500 hover:from-pink-600 hover:to-red-600 text-white font-semibold py-2 px-6 rounded-lg shadow-md hover:shadow-lg transition-all">
@@ -53,7 +53,7 @@ export default function App() {
             - hover:shadow-xl로 마우스 올렸을 때 효과도 추가 가능!
         */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-          <div className="bg-white p-6 rounded-lg border border-gray-200 shadow-md hover:shadow-xl transition-shadow">
+          <div className="bg-white p-6 rounded-lg border border-gray-200 shadow-md hover:shadow-lg transition-shadow">
             <div className="w-12 h-12 bg-blue-500 rounded-full mb-4 flex items-center justify-center text-white text-2xl font-bold">
               1
             </div>
@@ -69,7 +69,7 @@ export default function App() {
             <p className="text-gray-700">두 번째 카드입니다. 배경색도 바꿔보세요!</p>
           </div>
           
-          <div className="bg-white p-6 rounded-lg border-2 border-blue-300 shadow-md hover:shadow-xl transition-shadow">
+          <div className="bg-white p-6 rounded-lg border-8 border-pink-300 shadow-md hover:shadow-xl transition-shadow">
             <div className="w-12 h-12 bg-green-500 rounded-full mb-4 flex items-center justify-center text-white text-2xl font-bold">
               3
             </div>
@@ -91,11 +91,11 @@ export default function App() {
           <div className="overflow-x-auto">
             <table className="min-w-full border-collapse border border-gray-300">
               <thead>
-                <tr className="bg-blue-500 text-white">
-                  <th className="border border-gray-300 px-4 py-3 text-left font-semibold">과목</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left font-semibold">점수</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left font-semibold">등급</th>
-                  <th className="border border-gray-300 px-4 py-3 text-left font-semibold">비고</th>
+                <tr className="bg-green-500 text-white">
+                  <th className="border border-gray-300 px-4 py-5 text-center font-semibold">과목</th>
+                  <th className="border border-gray-300 px-4 py-5 text-center font-semibold">점수</th>
+                  <th className="border border-gray-300 px-4 py-3 text-center font-semibold">등급</th>
+                  <th className="border border-gray-300 px-4 py-3 text-center font-semibold">비고</th>
                 </tr>
               </thead>
               <tbody>
@@ -146,7 +146,7 @@ export default function App() {
         */}
         <div className="bg-gradient-to-r from-blue-100 via-purple-100 to-pink-100 p-8 rounded-lg mb-8 border-2 border-purple-200">
           <h2 className="text-2xl font-bold mb-4 text-gray-800">다양한 배경 실습</h2>
-          <p className="text-gray-800 mb-4">
+          <p className="text-gray-700 mb-4">
             이 섹션은 그라데이션 배경을 가지고 있습니다.
             배경색을 자유롭게 바꿔보세요!
           </p>
